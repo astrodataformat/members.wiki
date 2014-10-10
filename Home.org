@@ -10,8 +10,8 @@ and also the ways in which the data format may be utilized (choosing from
 
 #+BEGIN_QUOTE
 
-|Member Name | Continent | Wavelength(s) | Data Format | Usage Expertise |
-|------------+-----------+---------------+-------------+-----------------|
+|Member Name | Continent | Wavelength(s) | Format | Usage |
+|------------+-----------+---------------+--------+-------|
 |Brian Thomas | North America | Optical, X-ray | data cube, table | data processing, data preservation |
 |Tim Jenness | North America | Sub-millimeter? | image, ? | data processing, ? |
 |Jessica Mink | North America | Optical, ? | ? | data processing, ? |
