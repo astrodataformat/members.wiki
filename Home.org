@@ -3,17 +3,18 @@
 ** Member Expertise Roster
 This is a table of the members showing their background
 expertise. We desire to have broad membership so that we cover all 
-of the populated continents, the wavelength regimes in use in astronomy 
+of the populated continents, the wavelength regimes in use in astronomy,
+major forms in which data are organized ("data cube", "image", "table", "spectra")
 and also the ways in which the data format may be utilized (choosing from
 "application", "data processing", "data capture" and "data preservation")
 
 #+BEGIN_QUOTE
 
-|Member Name | Continent | Wavelength(s) | Usage Expertise |
-|------------+-----------+---------------+-----------------|
-|Brian Thomas | North America | Optical, X-ray | data processing, data preservation |
-|Tim Jenness | North America | Sub-millimeter? | data processing, ? |
-|Jessica Mink | North America | Optical, ? | data processing, ? |
-|Alex Hagen | North America | UV, Optical | data processing, ? |
+|Member Name | Continent | Wavelength(s) | Data Format | Usage Expertise |
+|------------+-----------+---------------+-------------+-----------------|
+|Brian Thomas | North America | Optical, X-ray | data cube, table | data processing, data preservation |
+|Tim Jenness | North America | Sub-millimeter? | image, ? | data processing, ? |
+|Jessica Mink | North America | Optical, ? | ? | data processing, ? |
+|Alex Hagen | North America | UV, Optical | ? | data processing, ? |
 
 #+END_QUOTE
