@@ -14,6 +14,7 @@ This is a table of the members showing their background expertise. We desire to 
 |------------+----------+---------------+--------+-------|
 |Eric Bray | N. America | ? | ? | ? |
 |David Berry | Europe | Sub-millimeter? | image? | data processing, ? |
+|Bruce Berriman | N. America | Infrared? | ? | ? |
 |Michael Droettboom | N. America | ? | ? | ? |
 |Alex Hagen | N. America | UV, Optical | ? | data processing, ? |
 |Tim Jenness | N. America | Sub-millimeter | image, data cubes | data processing, data capture, applications |
