@@ -12,6 +12,7 @@ This is a table of the members showing their background expertise. We desire to 
 
 |Member Name | Location | Wavelength(s) | Format | Usage |
 |------------+----------+---------------+--------+-------|
+|David Berry | Europe | Sub-millimeter? | image? | data processing, ? |
 |Alex Hagen | N. America | UV, Optical | ? | data processing, ? |
 |Tim Jenness | N. America | Sub-millimeter | image, data cubes | data processing, data capture, applications |
 |Jessica Mink | N. America | Optical, ? | ? | data processing, ? |
