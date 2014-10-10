@@ -3,7 +3,7 @@
 ** Member Expertise Roster
 This is a table of the members showing their background
 expertise. We desire to have broad membership so that we cover all 
-of the populated continents, the wavelengths regimes in use in astronomy 
+of the populated continents, the wavelength regimes in use in astronomy 
 and also the ways in which the data format may be utilized (choosing from
 "application", "data processing", "data capture" and "data preservation")
 
