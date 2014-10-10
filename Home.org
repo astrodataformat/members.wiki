@@ -22,5 +22,5 @@ This is a table of the members showing their background expertise. We desire to 
 |Reinhold Schaaf | Europe | ? | ? | ? |
 |Mark Taylor | Europe | ? | table? | applications? |
 |Brian Thomas | N. America | Optical, X-ray | database, image, table | data processing, data preservation |
-|Miguel de Val-Borro | N. America | Optical, Sub-millimeter | image, spectra | data processing, data preservation |
+|Miguel de Val-Borro | N. America | Optical, Sub-millimeter | image, spectra, timeseries | data processing, data preservation |
 #+END_QUOTE
