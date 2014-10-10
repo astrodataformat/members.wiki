@@ -19,5 +19,6 @@ organized in if you are expert
 |Tim Jenness | North America | Sub-millimeter | image (cubes) | data processing, data acquisition |
 |Jessica Mink | North America | Optical, ? | ? | data processing, ? |
 |Alex Hagen | North America | UV, Optical | ? | data processing, ? |
+|Miguel de Val-Borro | North America | Optical, Sub-millimeter | image, spectra | data processing, data preservation |
 
 #+END_QUOTE
