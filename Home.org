@@ -8,8 +8,9 @@ major forms in which data are organized* ("data cube", "image", "table", "spectr
 and also the ways in which the data format may be utilized (choosing from
 "application", "data processing", "data capture" and "data preservation")
 
-*"Format" is very file-specific. Feel free to add in other ways data are
-organized in if you are expert (ex. "timeseries", "event list", "database", ...)
+*"Format" list given is a minimal one we need to insure expertise in. Feel free 
+to add in other less common means of organizing the data in which you are expert 
+(ex. "timeseries", "event list", "database", ...)
 
 #+BEGIN_QUOTE
 
