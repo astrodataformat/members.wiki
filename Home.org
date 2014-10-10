@@ -10,12 +10,19 @@ This is a table of the members showing their background expertise. We desire to 
 
 #+BEGIN_QUOTE
 
-|Member Name | Continent | Wavelength(s) | Format | Usage |
-|------------+-----------+---------------+--------+-------|
-|Brian Thomas | North America | Optical, X-ray | database, image, table | data processing, data preservation |
-|Tim Jenness | North America | Sub-millimeter | image, data cubes | data processing, data capture, applications |
-|Jessica Mink | North America | Optical, ? | ? | data processing, ? |
-|Alex Hagen | North America | UV, Optical | ? | data processing, ? |
-|Miguel de Val-Borro | North America | Optical, Sub-millimeter | image, spectra | data processing, data preservation |
-
+|Member Name | Wavelength(s) | Format | Usage |
+|------------+---------------+--------+-------|
+||||| 
+| Asia (Pacific Rim) | | | |
+||||| 
+| Europe | | | |
+||||| 
+| North America | | | |
+|Alex Hagen |  UV, Optical | ? | data processing, ? |
+|Tim Jenness | Sub-millimeter | image, data cubes | data processing, data capture, applications |
+|Jessica Mink | Optical, ? | ? | data processing, ? |
+|Brian Thomas | Optical, X-ray | database, image, table | data processing, data preservation |
+|Miguel de Val-Borro | Optical, Sub-millimeter | image, spectra | data processing, data preservation |
+||||| 
+| South America | | | |
 #+END_QUOTE
