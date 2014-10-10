@@ -16,7 +16,7 @@ organized in if you are expert
 |Member Name | Continent | Wavelength(s) | Format | Usage |
 |------------+-----------+---------------+--------+-------|
 |Brian Thomas | North America | Optical, X-ray | database, image, table | data processing, data preservation |
-|Tim Jenness | North America | Sub-millimeter | image (cubes) | data processing, data acquisition |
+|Tim Jenness | North America | Sub-millimeter | image, data cubes | data processing, data capture, applications |
 |Jessica Mink | North America | Optical, ? | ? | data processing, ? |
 |Alex Hagen | North America | UV, Optical | ? | data processing, ? |
 |Miguel de Val-Borro | North America | Optical, Sub-millimeter | image, spectra | data processing, data preservation |
