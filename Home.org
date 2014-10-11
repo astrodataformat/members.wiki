@@ -12,7 +12,7 @@ This is a table of the members showing their background expertise. We desire to 
 
 |Member Name | Location | Wavelength(s) | Format | Usage |
 |------------+----------+---------------+--------+-------|
-|Eric Bray | N. America | ? | ? | ? |
+|Erik Bray | N. America | ? | ? | ? |
 |David Berry | Europe | Sub-millimeter? | image? | data processing, ? |
 |Bruce Berriman | N. America | Infrared? | ? | ? |
 |Michael Droettboom | N. America | ? | ? | ? |
