@@ -25,4 +25,5 @@ This is a table of the members showing their background expertise. We desire to 
 |Brian Thomas | N. America | Optical, X-ray | database, image, table | data processing, data preservation |
 |Miguel de Val-Borro | N. America | Optical, Sub-millimeter | image, spectra, timeseries | data processing, data preservation |
 |Juande Santander-Vela | Europe | Radio (sub-mm to meter) | image, data cubes | archive, discovery, data capture, applications |
+|Matthew Craig | N. America | Optical | image | data processing, data capture |
 #+END_QUOTE
