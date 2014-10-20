@@ -27,4 +27,5 @@ This is a table of the members showing their background expertise. We desire to 
 |Juande Santander-Vela | Europe | Radio (sub-mm to meter) | image, data cubes | archive, discovery, data capture, applications |
 |Matthew Craig | N. America | Optical | image | data processing, data capture |
 |Keith Shortridge | Australia | Optical | image, data cube, spectra | data processing, data capture, applications |
+|Adam Hincks | N. America | Radio/Millimetre | time series, database | data capture, data processing |
 #+END_QUOTE
