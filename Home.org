@@ -29,4 +29,6 @@ This is a table of the members showing their background expertise. We desire to 
 |Matthew Craig | N. America | Optical | image | data processing, data capture |
 |Keith Shortridge | Australia | Optical | image, data cube, spectra | data processing, data capture, applications |
 |Adam Hincks | N. America | Radio/Millimetre | time series, database | data capture, data processing |
+|Paul Harrison | Europe | Radio | data cube, time series, database | data capture, data processing, archive |
+
 #+END_QUOTE
